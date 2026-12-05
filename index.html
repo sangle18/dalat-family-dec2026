@@ -137,6 +137,7 @@ input.ck:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
 .stop.food .ic{border-color:#d9a400;color:light-dark(#8a6400,#f2c94c);background:light-dark(#fff8df,#2a2410)}
 .stop.cafe .ic{border-color:#8a5a3b;color:light-dark(#6b4129,#e0b48f);background:light-dark(#f7ede6,#2a1d15)}
 .stop.rest .ic{border-style:dashed;border-color:var(--mute);color:var(--mute)}
+.par{font-size:13px;font-weight:600;padding:3px 10px;border-radius:99px;background:light-dark(#e3eefc,#16263a);color:light-dark(#1d4f91,#9cc3f5)}
 .wx svg{width:15px;height:15px;vertical-align:-3px;margin-right:4px}
 .tips h3 svg{width:20px;height:20px;vertical-align:-4px;margin-right:6px;color:var(--sun)}
 @media(max-width:600px){.stop .t{left:-62px;width:42px}}
@@ -219,7 +220,8 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:20px 16px 36px
       <div><h3><svg aria-hidden="true"><use href="#i-car"/></svg>Đậu ô tô</h3><ul>
         <li>Nhãn xanh dưới mỗi điểm là thông tin chỗ đỗ xe trên Google Maps; Maps không phân biệt ô tô hay xe máy, nên gần tới thì gọi hỏi nếu quán nhỏ.</li>
         <li>Cấm đỗ cả ngày chẵn lẫn lẻ: Bùi Thị Xuân, Phan Bội Châu, Nguyễn Chí Thanh, Tăng Bạt Hổ, Trương Công Định, Nam Kỳ Khởi Nghĩa, Thủ Khoa Huân, Đoàn Thị Điểm, Bà Triệu, Lê Hồng Phong, Hai Bà Trưng (đoạn Hải Thượng – Tản Đà), Phan Đình Phùng (một đoạn). Từ 1/8/2026 cấm thêm Phạm Ngũ Lão, Nguyễn Văn Cừ.</li>
-        <li>Một số phố đỗ theo ngày chẵn/lẻ (Trần Phú, Nguyên Tử Lực…), một số cấm theo giờ quanh trường học. Đỗ sai phạt 600–800k: luôn nhìn biển P.131.</li>
+        <li>Đỗ theo ngày chẵn/lẻ: Trần Phú, Nguyên Tử Lực (đoạn Trần Quốc Toản – Viện Hạt nhân). Biển P.131b cấm đỗ ngày lẻ, P.131c cấm đỗ ngày chẵn. Chuyến đi: 7, 9, 11 là ngày lẻ; 8, 10 là ngày chẵn.</li>
+        <li>Không điểm nào trong lịch nằm trên phố cấm đỗ hay phố đỗ chẵn/lẻ. Riêng Trần Quốc Toản (quảng trường) chỉ được đỗ bên phải. Một số phố quanh trường học cấm ô tô theo giờ: đỗ sai phạt 600–800k, luôn nhìn biển.</li>
         <li>Pine View có giữ xe miễn phí: đi gần (Langfarm, Florest, Hoàng Diệu) có thể để xe ở khách sạn.</li></ul></div>
       <div><h3><svg aria-hidden="true"><use href="#i-flower"/></svg>Mùa này có gì</h3><ul>
         <li>Hoa dã quỳ vàng nở dọc đường đèo và ven đồi.</li>
@@ -248,7 +250,7 @@ const D=[
   ['9:00','cafe','Cà phê sáng: Chạm cà phê & kem bơ','27 Nguyễn Trãi. Ngồi thong thả, người lớn cà phê, bé ăn ít kem bơ (trời lạnh). Trong danh sách của anh, 4,7★. Hỏi trước có thú nuôi không.','Chạm cà phê & kem bơ 27 Nguyễn Trãi','Mở 07:30–22:00','Nguyễn Trãi không trong DS cấm đỗ – xem biển'],
   ['11:30','food','Trưa: Quán 2ơi! – Cơm Trưa','14bis Mai Hoa Thôn. Cơm nhà, chỉ bán buổi trưa.','Quán 2ơi Cơm Trưa Đà Lạt','Mở 10:00–15:00','Có bãi + gara miễn phí'],
   ['12:30','rest','Về khách sạn, bé ngủ trưa',''],
-  ['15:30','','Quảng trường Lâm Viên','Sân rộng cho bé chạy, nụ hoa atiso bằng kính. Miễn phí.','Quảng trường Lâm Viên','Mở cả ngày','Bãi đỗ miễn phí & có phí'],
+  ['15:30','','Quảng trường Lâm Viên','Sân rộng cho bé chạy, nụ hoa atiso bằng kính. Miễn phí.','Quảng trường Lâm Viên','Mở cả ngày','Bãi đỗ + đỗ bên phải Trần Quốc Toản'],
   ['17:30','food','Tối: Nem nướng Bà Hùng (Quán Gốc)','11 Chi Lăng. Trong danh sách của anh. Chi Lăng không nằm trong danh sách phố cấm đỗ.','Quán Nem nướng Bà Hùng Quán Gốc 11 Chi Lăng','Mở 09:00–21:00','Có bãi đỗ miễn phí'],
   ['18:30','','Tùy sức bé: dạo chợ đêm 30 phút','Nếu bé mệt thì về thẳng khách sạn. Mặc ấm.','Chợ Đêm Đà Lạt','Mở 17:30–24:00','Gửi ở bãi/gara chợ Đà Lạt']]},
  {id:'thu-4',d:'Thứ 4',date:'9/12',wx:'Mây nhiều',th:'Sáng đi cáp treo, chiều nghỉ ngơi ngồi cà phê. 1 điểm chơi.',s:[
@@ -295,7 +297,7 @@ const O=[
 document.getElementById('opts').innerHTML=O.map(o=>`<article class="card"><h3>${esc(o[0])}</h3><div class="meta">${o[2].map(t=>`<span class="tag${/Hỏi|Xa|Tạm/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div><p>${esc(o[1])}</p><a href="${M(o[4])}" target="_blank" rel="noopener">Bản đồ ↗</a><div class="swap">↔ ${esc(o[3])}</div></article>`).join('');
 document.getElementById('mylist').innerHTML=LS.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(x=>`<li><a href="${M(x[0])}" target="_blank" rel="noopener">${esc(x[0])}</a><span class="r">${x[1]?'★ '+x[1]:''}${x[2]?` <span class="tag${/Hỏi|Xa|xa|tránh|Đóng|không còn|cấm/.test(x[2])?' warn':''}">${esc(x[2])}</span>`:''}</span></li>`).join('')}</ul></div>`).join('');
 const K='dalat-done-v2';let done={};try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
-document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${IC(wxi(d.wx))}${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><span class="ic">${IC(pick(s))}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}${s[6]?`<span class="tag ${/không ghi|hẻm|cấm|biển/.test(s[6])?'warn':'park'}">${s[6]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
+document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="par">${parseInt(d.date)%2?'Ngày lẻ':'Ngày chẵn'}</span><span class="wx">${IC(wxi(d.wx))}${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><span class="ic">${IC(pick(s))}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}${s[6]?`<span class="tag ${/không ghi|hẻm|cấm|biển/.test(s[6])?'warn':'park'}">${s[6]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
 const nav=document.getElementById('nav');
 const prog=()=>{const tot=document.querySelectorAll('.ck').length,n=document.querySelectorAll('.ck:checked').length;document.getElementById('pg').textContent=n+'/'+tot+' điểm'};
 nav.innerHTML=D.map(d=>`<a href="#${d.id}">${d.d} · ${d.date}</a>`).join('')+'<a href="#tuy-chon">Tùy chọn</a><a href="#ds-cua-anh">DS của anh</a>'+'<span class="prog" id="pg"></span>';
