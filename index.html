@@ -26,6 +26,25 @@ html{scroll-padding-top:64px}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-bowl" viewBox="0 0 24 24"><path d="M3 11h18a9 9 0 0 1-18 0Z"/><path d="M8 7.5c0-1 1-1.5 1-2.5M12 7.5c0-1 1-1.5 1-2.5M16 7.5c0-1 1-1.5 1-2.5"/></symbol>
+<symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 9h12v5a5 5 0 0 1-5 5H9a5 5 0 0 1-5-5Z"/><path d="M16 11h2a2 2 0 0 1 0 4h-2"/><path d="M8 3.5v3M12 3.5v3"/></symbol>
+<symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5Z"/></symbol>
+<symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.5"/><circle cx="15.8" cy="9.2" r="2.5"/><circle cx="8.2" cy="9.2" r="2.5"/><circle cx="12" cy="9" r="1"/><path d="M12 12v9M12 17c-1.5-1.5-3.5-1.5-4.5-.5M12 18.5c1.5-1.5 3.5-1.5 4.5-.5"/></symbol>
+<symbol id="i-pine" viewBox="0 0 24 24"><path d="M12 2 6.5 10h3l-4 6h4l-3 4h11l-3-4h4l-4-6h3Z"/><path d="M12 20v2"/></symbol>
+<symbol id="i-cable" viewBox="0 0 24 24"><path d="M2 4l20 3"/><path d="M12 5.5V9"/><rect x="6" y="9" width="12" height="10" rx="2"/><path d="M6 13.5h12M10 9v4.5M14 9v4.5"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
+<symbol id="i-balloon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 1 6 6c0 4-3 7-6 7s-6-3-6-7a6 6 0 0 1 6-6Z"/><path d="M11 18h2l-1-2Z"/><path d="M12 18c0 2-2 2-2 4"/></symbol>
+<symbol id="i-castle" viewBox="0 0 24 24"><path d="M4 21V9l2-2 2 2v3h8V9l2-2 2 2v12Z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/><path d="M12 12V4l3 1.5L12 7"/></symbol>
+<symbol id="i-home" viewBox="0 0 24 24"><path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/></symbol>
+<symbol id="i-bud" viewBox="0 0 24 24"><path d="M12 3c-4 4-6 8-6 12h12c0-4-2-8-6-12Z"/><path d="M4 21h16M12 3v12M9 9l3 3 3-3"/></symbol>
+<symbol id="i-rain" viewBox="0 0 24 24"><path d="M7 15a4 4 0 0 1 .5-8A5 5 0 0 1 17 8a3.5 3.5 0 0 1 0 7Z"/><path d="M9 18l-1 3M13 18l-1 3M17 18l-1 3"/></symbol>
+<symbol id="i-cloud" viewBox="0 0 24 24"><path d="M7 18a4 4 0 0 1 .5-8A5 5 0 0 1 17 11a3.5 3.5 0 0 1 0 7Z"/></symbol>
+<symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+<symbol id="i-suncloud" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M9 2v1.5M3 8h1.5M4.8 3.8l1 1M13.2 3.8l-1 1"/><path d="M9 20a3.5 3.5 0 0 1 .4-7A4.5 4.5 0 0 1 18 14a3 3 0 0 1 0 6Z"/></symbol>
+<symbol id="i-car" viewBox="0 0 24 24"><path d="M3 16.5v-4.5l2-5h14l2 5v4.5Z"/><circle cx="7.5" cy="16.5" r="1.8"/><circle cx="16.5" cy="16.5" r="1.8"/><path d="M3 12h18"/></symbol>
+<symbol id="i-paw" viewBox="0 0 24 24"><circle cx="7" cy="9" r="1.8"/><circle cx="11" cy="6" r="1.8"/><circle cx="15" cy="7" r="1.8"/><circle cx="18" cy="11" r="1.8"/><path d="M8 17c0-3 2.5-5 4.5-5s4.5 2 4.5 5c0 2-2 2.5-4.5 2.5S8 19 8 17Z"/><path d="M4 4l16 16"/></symbol>
+</defs></svg>
 
 <style>
 .hero{background:var(--deep);color:#f3f7f2;padding:0;position:relative;overflow:hidden}
@@ -109,11 +128,23 @@ input.ck{appearance:none;width:22px;height:22px;flex:none;border:2px solid var(-
 input.ck:checked{background:var(--pine)}
 input.ck:checked::after{content:"";width:6px;height:11px;border:solid var(--bg);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
 input.ck:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.ic svg,.wx svg,.tips h3 svg{fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.stop::before{display:none}
+.stop{padding-left:30px}
+.stop .ic{position:absolute;left:-16px;top:9px;width:30px;height:30px;border-radius:50%;background:var(--bg);border:2px solid var(--pine);color:var(--pine);display:grid;place-items:center}
+.stop .ic svg{width:17px;height:17px}
+.stop.food .ic{border-color:#d9a400;color:light-dark(#8a6400,#f2c94c);background:light-dark(#fff8df,#2a2410)}
+.stop.cafe .ic{border-color:#8a5a3b;color:light-dark(#6b4129,#e0b48f);background:light-dark(#f7ede6,#2a1d15)}
+.stop.rest .ic{border-style:dashed;border-color:var(--mute);color:var(--mute)}
+.wx svg{width:15px;height:15px;vertical-align:-3px;margin-right:4px}
+.tips h3 svg{width:20px;height:20px;vertical-align:-4px;margin-right:6px;color:var(--sun)}
+@media(max-width:600px){.stop .t{left:-62px;width:42px}}
+.legend .lg{width:16px;height:16px;vertical-align:-3px;margin-right:5px;fill:none;stroke:var(--pine);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
 .legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 auto;max-width:1000px;padding:14px max(5vw,16px) 0}
 .legend i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--pine);margin-right:6px;vertical-align:-1px}
 @media(max-width:600px){ol.stops{margin-left:48px}.stop .t{left:-56px;width:46px;font-size:14px}}
 </style>
-<div class="legend"><span><i></i>Tham quan</span><span><i style="background:#f2b705;border-color:#f2b705"></i>Ăn uống</span><span><i style="background:#8a5a3b;border-color:#8a5a3b"></i>Cà phê</span><span><i style="border-style:dashed;border-color:var(--mute)"></i>Nghỉ / bé ngủ</span><span>Bấm ô vuông để đánh dấu đã đi</span></div>
+<div class="legend"><span><svg class="lg" aria-hidden="true"><use href="#i-pine"/></svg>Tham quan</span><span><svg class="lg" aria-hidden="true"><use href="#i-bowl"/></svg>Ăn uống</span><span><svg class="lg" aria-hidden="true"><use href="#i-cup"/></svg>Cà phê</span><span><svg class="lg" aria-hidden="true"><use href="#i-moon"/></svg>Nghỉ / bé ngủ</span><span>Bấm ô vuông để đánh dấu đã đi</span></div>
 <main id="days"></main>
 
 <style>
@@ -168,27 +199,27 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:20px 16px 36px
   <div class="wrap">
     <h2>Mang theo & lưu ý</h2>
     <div class="grid">
-      <div><h3>Thời tiết</h3><ul>
+      <div><h3><svg aria-hidden="true"><use href="#i-suncloud"/></svg>Thời tiết</h3><ul>
         <li>Ban ngày khoảng 24–25°C, sáng sớm và tối xuống 16°C.</li>
         <li>Thứ 2 có khả năng mưa giông buổi chiều; các ngày sau ít mưa, thứ 6 trời quang.</li>
         <li>Áo khoác, mũ len, vớ cho bé; áo mưa mỏng.</li></ul></div>
-      <div><h3>Khách sạn Pine View</h3><ul>
+      <div><h3><svg aria-hidden="true"><use href="#i-home"/></svg>Khách sạn Pine View</h3><ul>
         <li>23E Hoàng Văn Thụ, khu Cam Ly, phía tây trung tâm (cách chợ Đà Lạt khoảng 5 phút lái).</li>
         <li>Có giữ xe miễn phí, sân thượng ngắm cảnh, phòng gia đình.</li>
         <li>Không có bữa sáng: ăn sáng ở ngoài (đã gợi ý mỗi ngày).</li></ul></div>
-      <div><h3>Với bé 3 tuổi</h3><ul>
+      <div><h3><svg aria-hidden="true"><use href="#i-balloon"/></svg>Với bé 3 tuổi</h3><ul>
         <li>Đà Lạt nhiều dốc: địu hoặc xe đẩy gấp gọn tiện hơn xe đẩy to.</li>
         <li>Kem dưỡng ẩm, son dưỡng (trời khô, hanh).</li>
         <li>Giữ giờ ngủ trưa 12:30–15:00 để bé không quấy buổi tối.</li></ul></div>
-      <div><h3>Dị ứng lông thú</h3><ul>
+      <div><h3><svg aria-hidden="true"><use href="#i-paw"/></svg>Dị ứng lông thú</h3><ul>
         <li>Đã bỏ hết điểm có thú: không Puppy Farm, không Wonderland (có cho thú ăn), không Langbiang Land (có vườn thú), không ZooDoo.</li>
         <li>Quán cà phê Đà Lạt hay nuôi chó mèo: hỏi trước khi ngồi, chọn bàn ngoài trời nếu có.</li>
         <li>Mang theo thuốc dị ứng người dùng quen; kiểm tra phòng khách sạn không nhận thú cưng (Pine View không nhận).</li></ul></div>
-      <div><h3>Đậu ô tô</h3><ul>
+      <div><h3><svg aria-hidden="true"><use href="#i-car"/></svg>Đậu ô tô</h3><ul>
         <li>Nhãn xanh dưới mỗi điểm là thông tin chỗ đỗ xe trên Google Maps; Maps không phân biệt ô tô hay xe máy, nên gần tới thì gọi hỏi nếu quán nhỏ.</li>
         <li>Trên phố trung tâm Đà Lạt, ô tô đậu theo quy định ngày chẵn/lẻ: để ý biển báo.</li>
         <li>Pine View có giữ xe miễn phí: đi gần (Langfarm, Florest, Hoàng Diệu) có thể để xe ở khách sạn.</li></ul></div>
-      <div><h3>Mùa này có gì</h3><ul>
+      <div><h3><svg aria-hidden="true"><use href="#i-flower"/></svg>Mùa này có gì</h3><ul>
         <li>Hoa dã quỳ vàng nở dọc đường đèo và ven đồi.</li>
         <li>Festival Hoa Đà Lạt 2026 dự kiến khai mạc 12/12 (ngay sau chuyến đi), nhưng phố trung tâm đã trang trí hoa.</li>
         <li>Giờ mở cửa và giá vé hay thay đổi: xem Google Maps hoặc gọi trước.</li></ul></div>
@@ -199,6 +230,9 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:20px 16px 36px
 
 <script>
 {
+const IC=(n,c)=>`<svg ${c?`class="${c}"`:''} aria-hidden="true"><use href="#i-${n}"/></svg>`;
+const pick=s=>{const t=s[2];if(s[1]==='rest')return /phòng|dọn đồ/.test(t)?'home':'moon';if(s[1]==='food')return 'bowl';if(s[1]==='cafe')return 'cup';if(/Cáp treo/.test(t))return 'cable';if(/[Cc]hợ/.test(t))return 'bag';if(/Langfarm/.test(t))return 'castle';if(/MerPerle|Kid|nhà banh/.test(t))return 'balloon';if(/Quảng trường/.test(t))return 'bud';if(/hoa|Hoa|Florest/.test(t))return 'flower';return 'pine'};
+const wxi=w=>/Có thể mưa/.test(w)?'rain':/Mây/.test(w)?'cloud':/Ít mưa/.test(w)?'suncloud':'sun';
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Đà Lạt');
 const D=[
@@ -258,7 +292,7 @@ const O=[
 document.getElementById('opts').innerHTML=O.map(o=>`<article class="card"><h3>${esc(o[0])}</h3><div class="meta">${o[2].map(t=>`<span class="tag${/Hỏi|Xa|Tạm/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div><p>${esc(o[1])}</p><a href="${M(o[4])}" target="_blank" rel="noopener">Bản đồ ↗</a><div class="swap">↔ ${esc(o[3])}</div></article>`).join('');
 document.getElementById('mylist').innerHTML=LS.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(x=>`<li><a href="${M(x[0])}" target="_blank" rel="noopener">${esc(x[0])}</a><span class="r">${x[1]?'★ '+x[1]:''}${x[2]?` <span class="tag${/Hỏi|Xa|xa|tránh|Đóng|không còn/.test(x[2])?' warn':''}">${esc(x[2])}</span>`:''}</span></li>`).join('')}</ul></div>`).join('');
 const K='dalat-done-v2';let done={};try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
-document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}${s[6]?`<span class="tag ${/không ghi|hẻm/.test(s[6])?'warn':'park'}">${s[6]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
+document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${IC(wxi(d.wx))}${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><span class="ic">${IC(pick(s))}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}${s[6]?`<span class="tag ${/không ghi|hẻm/.test(s[6])?'warn':'park'}">${s[6]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
 const nav=document.getElementById('nav');
 const prog=()=>{const tot=document.querySelectorAll('.ck').length,n=document.querySelectorAll('.ck:checked').length;document.getElementById('pg').textContent=n+'/'+tot+' điểm'};
 nav.innerHTML=D.map(d=>`<a href="#${d.id}">${d.d} · ${d.date}</a>`).join('')+'<a href="#tuy-chon">Tùy chọn</a><a href="#ds-cua-anh">DS của anh</a>'+'<span class="prog" id="pg"></span>';
