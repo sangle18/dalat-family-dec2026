@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Đà Lạt 7–11/12</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&family=Lora:wght@600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: ấm áp, gia đình, gọn gàng như sổ tay du lịch
+   IDEA: tấm bưu thiếp Đà Lạt + sổ lịch trình có ô tick
+   PICTURE: đồi thông nhiều lớp trong sương, hoa dã quỳ, ghim khách sạn
+   COLOUR/TYPE: xanh thông đậm, sương trắng, vàng dã quỳ; Lora + Be Vietnam Pro
+   LAYOUT: bưu thiếp đầu trang, hàng ngày, danh sách giờ treo lề */
+:root{color-scheme:light dark;--bg:light-dark(#f4f7f3,#0f1a16);--card:light-dark(#fff,#16241f);--ink:light-dark(#14231d,#e8efe9);--mute:light-dark(#5a6b63,#9fb1a8);--pine:light-dark(#1f4a3a,#7fc2a2);--deep:#173c2f;--sun:#f2b705;--line:light-dark(#dfe7e1,#25362f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Lora,Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+a{color:var(--pine)}
+.band{padding:clamp(24px,4vw,56px) max(5vw,16px)}
+.wrap{max-width:1000px;margin:0 auto}
+.scroll{overflow-x:auto}
+html{scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--deep);color:#f3f7f2;padding:0;position:relative;overflow:hidden}
+.hero .txt{position:relative;z-index:2;max-width:1000px;margin:0 auto;padding:clamp(28px,5vw,56px) max(5vw,16px) 0}
+.hero h1{font-size:clamp(32px,6vw,52px)}
+.hero p{margin:10px 0 0;color:#cfe0d6;max-width:56ch}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);padding:6px 12px;border-radius:99px;font-size:14px;white-space:nowrap}
+.chip b{color:var(--sun)}
+.hero svg{display:block;width:100%;height:clamp(170px,30vw,280px);margin-top:-10px}
+.mist{animation:drift 14s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(40px)}}
+</style>
+<header class="hero">
+  <div class="txt">
+    <h1>Đà Lạt cả nhà, thứ 2 đến thứ 6</h1>
+    <p>Lịch trình 5 ngày (7–11/12/2026) cho ba, mẹ và bé 3 tuổi. Mỗi ngày đi nhẹ nhàng: buổi sáng đi chơi, trưa về cho bé ngủ, chiều tối đi gần.</p>
+    <div class="chips">
+      <span class="chip">🏨 <b>Pine View</b> · 23E Hoàng Văn Thụ</span>
+      <span class="chip">Nhận phòng 14:00 · trả 12:00</span>
+      <span class="chip">16–25°C</span>
+    </div>
+  </div>
+  <svg viewBox="0 0 1200 280" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <defs>
+      <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#173c2f"/><stop offset="1" stop-color="#2f6650"/></linearGradient>
+      <g id="pine"><path d="M0 0 L-14 30 H-6 L-18 56 H-7 L-22 86 H22 L7 56 H18 L6 30 H14 Z"/><rect x="-3" y="86" width="6" height="12"/></g>
+      <g id="daquy"><circle r="7" fill="#f2b705"/><circle r="3" fill="#7a4b12"/></g>
+    </defs>
+    <rect width="1200" height="280" fill="url(#sky)"/>
+    <circle cx="960" cy="70" r="34" fill="#f6e7b0" opacity=".85"/>
+    <path d="M0 170 Q200 90 420 150 T820 120 T1200 140 V280 H0Z" fill="#3e7a60" opacity=".55"/>
+    <g fill="#2c5d48" opacity=".8">
+      <use href="#pine" x="120" y="96"/><use href="#pine" x="170" y="110"/><use href="#pine" x="700" y="86"/><use href="#pine" x="745" y="100"/><use href="#pine" x="1080" y="92"/>
+    </g>
+    <ellipse class="mist" cx="520" cy="185" rx="380" ry="22" fill="#fff" opacity=".18"/>
+    <path d="M0 215 Q300 160 600 205 T1200 195 V280 H0Z" fill="#1c4636"/>
+    <g fill="#12301f">
+      <use href="#pine" x="60" y="150" transform="scale(1)"/><use href="#pine" x="330" y="158"/><use href="#pine" x="380" y="170"/><use href="#pine" x="900" y="150"/><use href="#pine" x="950" y="165"/><use href="#pine" x="1150" y="160"/>
+    </g>
+    <g>
+      <use href="#daquy" x="460" y="238"/><use href="#daquy" x="482" y="246"/><use href="#daquy" x="505" y="236"/><use href="#daquy" x="790" y="248"/><use href="#daquy" x="812" y="240"/><use href="#daquy" x="240" y="250"/>
+    </g>
+    <g transform="translate(620 150)">
+      <path d="M0 0 C-18 0 -26 14 -26 26 C-26 44 0 66 0 66 C0 66 26 44 26 26 C26 14 18 0 0 0Z" fill="#f2b705"/>
+      <circle cy="25" r="9" fill="#173c2f"/>
+    </g>
+  </svg>
+</header>
+
+<style>
+nav.days{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+nav.days .in{display:flex;gap:6px;max-width:1000px;margin:0 auto;padding:10px max(5vw,16px)}
+nav.days a{flex:none;text-decoration:none;color:var(--ink);padding:8px 14px;border-radius:99px;border:1px solid var(--line);font-size:14px;font-weight:600;min-height:40px;display:flex;align-items:center}
+nav.days a:hover,nav.days a:focus-visible{background:var(--pine);color:var(--bg);outline:none}
+.prog{font-size:13px;color:var(--mute);margin-left:auto;white-space:nowrap;align-self:center;padding-left:8px}
+</style>
+<nav class="days"><div class="in scroll" id="nav"></div></nav>
+
+<style>
+.day{max-width:1000px;margin:0 auto}
+.dh{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin-bottom:6px}
+.dh h2{font-size:clamp(26px,4vw,34px)}
+.dh .date{color:var(--mute);font-weight:600}
+.theme{color:var(--mute);margin:0 0 16px;max-width:65ch}
+.wx{display:inline-block;font-size:13px;background:light-dark(#fff4cc,#3a3214);color:light-dark(#6b5200,#f2d77a);padding:3px 10px;border-radius:99px;margin-left:4px}
+ol.stops{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);margin-left:58px}
+.stop{position:relative;padding:12px 0 14px 22px}
+.stop .t{position:absolute;left:-66px;top:13px;width:56px;text-align:right;font-weight:800;color:var(--pine);font-size:15px;white-space:nowrap}
+.stop::before{content:"";position:absolute;left:-7px;top:18px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:2px solid var(--pine)}
+.stop.food::before{background:var(--sun);border-color:var(--sun)}
+.stop.cafe::before{background:#8a5a3b;border-color:#8a5a3b}
+.stop.rest::before{border-style:dashed;border-color:var(--mute)}
+.stop h3{font-family:"Be Vietnam Pro",sans-serif;font-size:17px;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+.stop p{margin:4px 0 0;color:var(--mute);font-size:15px;max-width:62ch}
+.stop .links{margin-top:6px;display:flex;gap:12px;flex-wrap:wrap;font-size:14px}
+.tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:light-dark(#e6f0ea,#1f3a2f);color:var(--pine);white-space:nowrap}
+.stop.done h3 span.n{text-decoration:line-through;opacity:.55}
+input.ck{appearance:none;width:22px;height:22px;flex:none;border:2px solid var(--pine);border-radius:6px;margin:1px 0 0;cursor:pointer;display:grid;place-items:center}
+input.ck:checked{background:var(--pine)}
+input.ck:checked::after{content:"";width:6px;height:11px;border:solid var(--bg);border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+input.ck:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 auto;max-width:1000px;padding:14px max(5vw,16px) 0}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;border:2px solid var(--pine);margin-right:6px;vertical-align:-1px}
+@media(max-width:600px){ol.stops{margin-left:48px}.stop .t{left:-56px;width:46px;font-size:14px}}
+</style>
+<div class="legend"><span><i></i>Tham quan</span><span><i style="background:#f2b705;border-color:#f2b705"></i>Ăn uống</span><span><i style="background:#8a5a3b;border-color:#8a5a3b"></i>Cà phê</span><span><i style="border-style:dashed;border-color:var(--mute)"></i>Nghỉ / bé ngủ</span><span>Bấm ô vuông để đánh dấu đã đi</span></div>
+<main id="days"></main>
+
+<style>
+.opt{background:light-dark(#eaf1ec,#13201b)}
+.opt h2{font-size:clamp(26px,4vw,34px)}
+.opt .lead{color:var(--mute);margin:8px 0 18px;max-width:65ch}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;display:flex;flex-direction:column;gap:6px}
+.card h3{font-family:"Be Vietnam Pro",sans-serif;font-size:17px;font-weight:700}
+.card p{margin:0;font-size:15px;color:var(--mute)}
+.card .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:2px}
+.card .swap{font-size:14px;color:var(--ink);border-top:1px dashed var(--line);padding-top:8px;margin-top:auto}
+.card a{font-size:14px}
+.tag.warn{background:light-dark(#fff1d6,#3a2c12);color:light-dark(#8a5a00,#f2c46b)}
+</style>
+<section class="band opt" id="tuy-chon">
+  <div class="wrap">
+    <h2>Tùy chọn thay thế</h2>
+    <p class="lead">Nếu không thích điểm nào trong lịch, đổi sang một trong các chỗ dưới đây. Em đã bỏ những nơi có cưỡi ngựa, vườn thú hay cho thú ăn.</p>
+    <div class="cards" id="opts"></div>
+  </div>
+</section>
+
+<style>
+.tips{background:var(--deep);color:#eef4ef}
+.tips h2{font-size:clamp(26px,4vw,34px);margin-bottom:16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:18px}
+.grid div{border-top:2px solid var(--sun);padding-top:12px}
+.grid h3{font-family:"Be Vietnam Pro",sans-serif;font-size:17px;margin-bottom:6px;color:#fff}
+.grid ul{margin:0;padding-left:18px;color:#cfe0d6;font-size:15px}
+.grid li{margin:3px 0}
+footer{font-size:13px;color:var(--mute);text-align:center;padding:20px 16px 36px}
+</style>
+<section class="band tips">
+  <div class="wrap">
+    <h2>Mang theo & lưu ý</h2>
+    <div class="grid">
+      <div><h3>Thời tiết</h3><ul>
+        <li>Ban ngày khoảng 24–25°C, sáng sớm và tối xuống 16°C.</li>
+        <li>Thứ 2 có khả năng mưa giông buổi chiều; các ngày sau ít mưa, thứ 6 trời quang.</li>
+        <li>Áo khoác, mũ len, vớ cho bé; áo mưa mỏng.</li></ul></div>
+      <div><h3>Khách sạn Pine View</h3><ul>
+        <li>23E Hoàng Văn Thụ, khu Cam Ly, phía tây trung tâm (cách chợ Đà Lạt khoảng 5 phút lái).</li>
+        <li>Có giữ xe miễn phí, sân thượng ngắm cảnh, phòng gia đình.</li>
+        <li>Không có bữa sáng: ăn sáng ở ngoài (đã gợi ý mỗi ngày).</li></ul></div>
+      <div><h3>Với bé 3 tuổi</h3><ul>
+        <li>Đà Lạt nhiều dốc: địu hoặc xe đẩy gấp gọn tiện hơn xe đẩy to.</li>
+        <li>Kem dưỡng ẩm, son dưỡng (trời khô, hanh).</li>
+        <li>Giữ giờ ngủ trưa 12:30–15:00 để bé không quấy buổi tối.</li></ul></div>
+      <div><h3>Dị ứng lông thú</h3><ul>
+        <li>Đã bỏ hết điểm có thú: không Puppy Farm, không Wonderland (có cho thú ăn), không Langbiang Land (có vườn thú), không ZooDoo.</li>
+        <li>Quán cà phê Đà Lạt hay nuôi chó mèo: hỏi trước khi ngồi, chọn bàn ngoài trời nếu có.</li>
+        <li>Mang theo thuốc dị ứng người dùng quen; kiểm tra phòng khách sạn không nhận thú cưng (Pine View không nhận).</li></ul></div>
+      <div><h3>Mùa này có gì</h3><ul>
+        <li>Hoa dã quỳ vàng nở dọc đường đèo và ven đồi.</li>
+        <li>Festival Hoa Đà Lạt 2026 dự kiến khai mạc 12/12 (ngay sau chuyến đi), nhưng phố trung tâm đã trang trí hoa.</li>
+        <li>Giờ mở cửa và giá vé hay thay đổi: xem Google Maps hoặc gọi trước.</li></ul></div>
+    </div>
+  </div>
+</section>
+<footer>Lịch trình gợi ý, đổi thứ tự thoải mái theo thời tiết và sức của bé. Bấm "Bản đồ" để mở Google Maps.</footer>
+
+<script>
+{
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Đà Lạt');
+const D=[
+ {id:'thu-2',d:'Thứ 2',date:'7/12',wx:'Có thể mưa chiều',th:'Đến nơi, nhận phòng, chơi ngay cạnh khách sạn. Ngày đầu đi ít cho cả nhà quen thời tiết.',s:[
+  ['12:00','food','Ăn trưa: mì Quảng Hoàng Diệu','5B Hoàng Diệu, gần khách sạn. Sợi mì mềm, bé ăn được.','Mì Quảng Hoàng Diệu'],
+  ['14:00','rest','Nhận phòng Pine View, bé ngủ trưa','Nghỉ đến khoảng 15:30.','Pine View Hotel Dalat'],
+  ['16:00','','Vườn ánh sáng Lumiere','Phần lớn khu tham quan ở trong nhà, hợp với chiều thứ 2 có thể mưa. Nhiều đèn màu, bé thích.','Vườn ánh sáng Lumiere','Trong nhà'],
+  ['18:30','food','Tối: lẩu bò Quán Gỗ','29/1 Hoàng Diệu, gần khách sạn. Quán nhà gỗ ấm áp, hợp tối se lạnh. Đông khách, nên đến sớm.','Lẩu bò Quán Gỗ Hoàng Diệu']]},
+ {id:'thu-3',d:'Thứ 3',date:'8/12',wx:'Ít mưa',th:'Trung tâm thành phố: hoa, hồ và chợ đêm.',s:[
+  ['7:30','food','Sáng: bún bò hoặc bánh mì xíu mại','Bún bò Ngọc Hiếu (128 Ngô Quyền) hoặc bánh mì xíu mại nóng, chén xíu mại riêng cho bé.','Bánh mì xíu mại'],
+  ['8:30','','Vườn hoa Thành phố','Đi dạo, nhiều hoa, đường bằng, bé chạy chơi thoải mái.','Vườn hoa thành phố'],
+  ['10:00','','Hồ Xuân Hương: đạp vịt / dạo quanh hồ','Đạp thuyền thiên nga, bé thích. Mặc áo phao cho bé.','Hồ Xuân Hương'],
+  ['11:30','food','Trưa: cơm niêu','Món nhà, dễ ăn cho cả nhà.','Cơm niêu'],
+  ['12:30','rest','Về khách sạn, bé ngủ trưa',''],
+  ['15:30','','Quảng trường Lâm Viên + khu chơi tầng hầm','Nụ hoa atiso và bông dã quỳ khổng lồ bằng kính, sân rộng, không mất vé. Tầng hầm có khu vui chơi; trên sân có ô tô điện, patin cho trẻ.','Quảng trường Lâm Viên','Không thú'],
+  ['17:00','cafe','Cà phê: Doha Coffee','Ngay quảng trường Lâm Viên, ngồi nhìn bé chơi. Hỏi quán có nuôi chó mèo không trước khi ngồi.','Doha Coffee Đà Lạt'],
+  ['18:00','food','Tối: nem nướng Bà Hùng + chợ đêm','Nem nướng cuốn rau. Sau đó dạo chợ đêm: bánh tráng nướng, sữa đậu nành nóng, khoai nướng.','Nem nướng Bà Hùng','Mặc ấm']]},
+ {id:'thu-4',d:'Thứ 4',date:'9/12',wx:'Mây nhiều',th:'Hồ Tuyền Lâm và cáp treo, chiều về chơi gần khách sạn.',s:[
+  ['7:30','food','Sáng: bánh căn','Bánh căn trứng nóng, nước chấm xíu mại.','Bánh căn'],
+  ['8:30','','Cáp treo Robin Hill → Thiền viện Trúc Lâm','Ngồi cabin ngắm rừng thông, xuống Thiền viện đi dạo vườn hoa, nhìn ra hồ Tuyền Lâm.','Cáp treo Đà Lạt Robin Hill'],
+  ['10:30','','Dạo hồ Tuyền Lâm','Bờ hồ rừng thông, có thể đi thuyền ngắn trên hồ.','Hồ Tuyền Lâm'],
+  ['11:45','food','Trưa: lẩu cá tầm','Lẩu cá tầm Dì 5 gần chợ Đà Lạt, hoặc nhà hàng cá tầm trên đường về.','Lẩu cá tầm Dì 5'],
+  ['13:00','rest','Về khách sạn, bé ngủ trưa',''],
+  ['15:30','','Langfarm Center – Nông trại Cổ Tích','1B Hoàng Văn Thụ, đi bộ được từ khách sạn. Khu khủng long mô hình; trẻ dưới 6 tuổi có khu vui chơi trong nhà riêng.','Langfarm Center Nông trại cổ tích','Gần KS'],
+  ['17:00','cafe','Cà phê: Tròn Quán','Hẻm 79, số 8 Bùi Thị Xuân. Quán gỗ nhỏ, ấm, nhiều nắng. Hỏi quán có nuôi chó mèo không.','Tròn Quán cafe Bùi Thị Xuân'],
+  ['18:30','food','Tối: lẩu gà lá é','Tư Béo (321 Hai Bà Trưng) hoặc Tao Ngộ. Gà nướng cơm lam cho bé.','Lẩu gà lá é Tư Béo']]},
+ {id:'thu-5',d:'Thứ 5',date:'10/12',wx:'Nắng nhẹ',th:'Ngày khu vui chơi cho bé: nhà banh, lều nhún, Lego. Không có thú.',s:[
+  ['7:30','food','Sáng: bánh mì xíu mại hoặc phở','Ăn nhẹ trước khi đi.','Bánh mì xíu mại'],
+  ['8:30','','Tea Resort Prenn – Kid\'s Club','Quốc lộ 20, chân đèo Prenn. Khu trẻ em có nhà banh, lều nhảy Jump, vườn Lego. Người lớn có trò mạnh nếu muốn.','Tea Resort Prenn Đà Lạt','Không thú'],
+  ['11:30','food','Trưa: gà nướng cơm lam','Gà nướng da giòn, cơm lam dẻo.','Gà nướng cơm lam'],
+  ['12:30','rest','Về khách sạn, bé ngủ trưa',''],
+  ['15:30','','MerPerle – Family Club','Khu vui chơi trong khách sạn MerPerle, nhận cả khách vãng lai: nhà banh, lều nhảy, Lego, khu game. Trong nhà, không lo trời lạnh.','MerPerle Dalat Hotel','Trong nhà'],
+  ['17:00','cafe','Cà phê: Windmills – Nhà 9 cánh','1 Lê Đại Hành, gần hồ Xuân Hương. Hỏi trước có thú nuôi không.','Windmills Coffee Lê Đại Hành'],
+  ['18:30','food','Tối: nướng BBQ Xích Lô quán','Gà nướng, thịt nướng, cơm lam, lẩu gà. Chọn bàn gần bếp than cho ấm.','Xích Lô quán Đà Lạt']]},
+ {id:'thu-6',d:'Thứ 6',date:'11/12',wx:'Trời quang',th:'Mua quà, trả phòng, về nhà.',s:[
+  ['7:30','food','Sáng: bánh căn hoặc bún bò','Ăn no trước khi về.','Bún bò Đà Lạt'],
+  ['8:30','','Chợ Đà Lạt: mua quà','Mứt, atiso, dâu tây, bơ, hoa khô. Gói đồ dễ vỡ kỹ.','Chợ Đà Lạt'],
+  ['10:00','','Dự phòng: Phạm\'s Garden Coffee','Quán sân vườn rộng, có chỗ chơi cho trẻ. Hỏi trước có thú nuôi không.','Phạm\'s Garden Coffee Đà Lạt'],
+  ['11:00','rest','Về khách sạn dọn đồ, trả phòng 12:00',''],
+  ['12:00','food','Trưa rồi lên đường','Ăn trưa gần khách sạn, cho bé ngủ trên đường về.','Pine View Hotel Dalat']]}
+];
+const O=[
+ ['Ga Đà Lạt + tàu cổ Trại Mát','Nhà ga cổ, chuyến tàu chạy chậm khoảng 7 km qua đồi, nhà kính, vườn hoa. Bé 3 tuổi thường rất thích đi tàu.',['Trong phố','Vé tàu 98–191k/lượt','Không thú'],'Thay Vườn hoa Thành phố (sáng thứ 3).','Ga Đà Lạt'],
+ ['Đường hầm điêu khắc (đất sét)','Đường hầm và mô hình Đà Lạt xưa bằng đất sét, hồ Vô Cực. Mở 7:00–17:00. Đi buổi sáng 8:00–9:30 cho mát.',['~13–15 km','90k NL · 30k trẻ 1–1,2 m','Không thú'],'Ghép với sáng thứ 4 (cùng hướng hồ Tuyền Lâm).','Đường hầm điêu khắc Đà Lạt'],
+ ['Đồi chè Cầu Đất','Đồi chè xanh, cầu gỗ săn mây, nhà máy trà cổ. Vào cửa miễn phí, chỉ trả tiền gửi xe. Tháng 12 vẫn là mùa săn mây.',['~20–25 km','Miễn phí','Đi sớm'],'Thay Tea Resort Prenn (sáng thứ 5) nếu cả nhà thích cảnh.','Đồi chè Cầu Đất'],
+ ['Samten Hills','Đại bảo tháp, vườn rộng, cho trẻ tham gia thu hoạch nông sản. Có xe đưa đón 2 chiều từ trung tâm.',['Xa (Đơn Dương)','180–250k','Đi nửa ngày'],'Thay cả buổi sáng thứ 4 hoặc thứ 5.','Samten Hills Dalat'],
+ ['Lạc Tiên Giới','Hồ nước, khinh khí cầu trang trí, đàn piano trắng, có cho thuê trang phục chụp ảnh gia đình.',['Ngoại ô','Check-in'],'Thay buổi chiều thứ 4 nếu muốn chụp ảnh đẹp.','Lạc Tiên Giới Đà Lạt'],
+ ['Dapa Hill','Khu nhà gỗ, đồi hoa, có khu trẻ em với nhà banh, góc tô tượng và đạp vịt trên hồ.',['Khu vui chơi','Bé thích'],'Thay MerPerle (chiều thứ 5).','Dapa Hill Đà Lạt'],
+ ['Fresh Garden','Vườn hoa lớn, cúc họa mi, ngọc thảo; cách khách sạn khoảng 850 m.',['Gần KS','Hỏi trước có thú?'],'Chiều nào rảnh thì đi bộ qua.','Fresh Garden Đà Lạt'],
+ ['Dinh Bảo Đại III + Nhà thờ Con Gà','Hai điểm kiến trúc cổ, đi nhanh 1–1,5 tiếng. Dinh cách khách sạn khoảng 3,4 km.',['Trong phố','Đi nhanh'],'Lấp chỗ trống buổi sáng thứ 6.','Dinh Bảo Đại III'],
+ ['Cà phê Đồi chè Cầu Đất','Quán view toàn đồi chè, có chỗ chơi cho trẻ, bàn ngoài trời. Đồ uống hơi đắt.',['Cà phê','Có chỗ chơi trẻ'],'Ngồi nghỉ khi đi đồi chè.','Cafe Đồi chè Cầu Đất'],
+ ['Tulu Tula Coffee','Quán nhiều góc chụp ảnh kiểu cổ tích, quốc lộ 20 hướng Cầu Đất.',['Cà phê','Hỏi trước có thú?'],'Ghé trên đường đi/về Cầu Đất.','Tulu Tula Coffee'],
+ ['Cà phê Ký Ức','Trang trí kiểu châu Âu, tuyết trắng và rừng thông, có view mây.',['Cà phê','Hỏi trước có thú?'],'Thay Windmills (chiều thứ 5).','Cafe Ký Ức Đà Lạt']
+];
+document.getElementById('opts').innerHTML=O.map(o=>`<article class="card"><h3>${esc(o[0])}</h3><div class="meta">${o[2].map(t=>`<span class="tag${/Hỏi|Xa/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div><p>${esc(o[1])}</p><a href="${M(o[4])}" target="_blank" rel="noopener">Bản đồ ↗</a><div class="swap">↔ ${esc(o[3])}</div></article>`).join('');
+const K='dalat-done';let done={};try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
+const nav=document.getElementById('nav');
+const prog=()=>{const tot=document.querySelectorAll('.ck').length,n=document.querySelectorAll('.ck:checked').length;document.getElementById('pg').textContent=n+'/'+tot+' điểm'};
+nav.innerHTML=D.map(d=>`<a href="#${d.id}">${d.d} · ${d.date}</a>`).join('')+'<a href="#tuy-chon">Tùy chọn</a>'+'<span class="prog" id="pg"></span>';
+prog();
+document.addEventListener('change',e=>{if(!e.target.classList.contains('ck'))return;done[e.target.id]=e.target.checked;e.target.closest('.stop').classList.toggle('done',e.target.checked);try{localStorage.setItem(K,JSON.stringify(done))}catch(x){}prog()});
+}
+</script>
+</body>
+</html>
