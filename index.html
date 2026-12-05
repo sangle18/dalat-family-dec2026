@@ -181,45 +181,46 @@ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Đà Lạt');
 const D=[
  {id:'thu-2',d:'Thứ 2',date:'7/12',wx:'Có thể mưa chiều',th:'Đến nơi, nhận phòng, chơi ngay cạnh khách sạn. Ngày đầu đi ít cho cả nhà quen thời tiết.',s:[
-  ['12:00','food','Ăn trưa: cơm gà xối mỡ A Lũ','Cơm gà giòn, dễ ăn cho bé, ăn nhanh rồi về nhận phòng.','Cơm Gà Xối Mỡ A Lũ'],
-  ['14:00','rest','Nhận phòng Pine View, bé ngủ trưa','Nghỉ đến khoảng 15:30.','Pine View Hotel Dalat'],
-  ['16:00','','Vườn ánh sáng Lumiere','Phần lớn khu tham quan ở trong nhà, hợp với chiều thứ 2 có thể mưa. Nhiều đèn màu, bé thích.','Vườn ánh sáng Lumiere','Trong nhà'],
-  ['18:30','food','Tối: lẩu bò Quán Gỗ','29/1 Hoàng Diệu, gần khách sạn. Quán nhà gỗ ấm áp, hợp tối se lạnh. Đông khách, nên đến sớm.','Lẩu bò Quán Gỗ Hoàng Diệu']]},
+  ['12:00','food','Ăn trưa: Cơm gà Hoàng Diệu','Số 2 Hoàng Diệu, gần khách sạn. Cơm gà xối mỡ / gà luộc, có combo gia đình. Đánh giá phục vụ lẫn lộn; dự phòng: Cơm gà Lâm Hà (Phan Đình Phùng, 10:00–19:00).','Cơm gà Hoàng Diệu 2 Hoàng Diệu'],
+  ['14:00','rest','Nhận phòng Pine View, bé ngủ trưa','23E Hoàng Văn Thụ. Nghỉ đến khoảng 15:30.','Pine View Hotel Dalat'],
+  ['15:45','','Langfarm Center – Nông trại Cổ Tích','1B Hoàng Văn Thụ, gần khách sạn. Mở 7:30–17:30, hotline 0931 904 904. Có khu vui chơi trong nhà riêng cho trẻ dưới 6 tuổi, hợp chiều có thể mưa. Khu Underland chỉ nhận trẻ từ 0,9 m.','Langfarm Center 1B Hoàng Văn Thụ','Gần KS'],
+  ['18:30','food','Tối: lẩu bò Quán Gỗ (Ba Toa)','29/1 Hoàng Diệu, mở khoảng 10:00–22:00 (nhận khách cuối 21:30). Quán trong hẻm nhỏ, ô tô đậu ngoài đầu hẻm. Đông khách, nên đến sớm.','Lẩu bò Ba Toa Quán Gỗ 29/1 Hoàng Diệu']]},
  {id:'thu-3',d:'Thứ 3',date:'8/12',wx:'Ít mưa',th:'Trung tâm thành phố: hoa, hồ và chợ đêm.',s:[
-  ['7:30','food','Sáng: bún bò hoặc bánh mì xíu mại','Bún bò Ngọc Hiếu (128 Ngô Quyền) hoặc bánh mì xíu mại nóng, chén xíu mại riêng cho bé.','Bánh mì xíu mại'],
-  ['8:30','','Vườn hoa Thành phố','Đi dạo, nhiều hoa, đường bằng, bé chạy chơi thoải mái.','Vườn hoa thành phố'],
+  ['7:30','food','Sáng: bánh mì xíu mại Bà Hồng','72 Yersin. Chén xíu mại riêng cho bé.','Bánh mì xíu mại Bà Hồng 72 Yersin'],
+  ['8:30','','Vườn hoa Thành phố','Đi dạo, nhiều hoa, đường bằng, bé chạy chơi thoải mái.','Vườn hoa thành phố Đà Lạt'],
   ['10:00','','Hồ Xuân Hương: đạp vịt / dạo quanh hồ','Đạp thuyền thiên nga, bé thích. Mặc áo phao cho bé.','Hồ Xuân Hương'],
-  ['11:30','food','Trưa: cơm niêu','Món nhà, dễ ăn cho cả nhà.','Cơm niêu'],
+  ['11:30','food','Trưa: cơm niêu','Món nhà, dễ ăn cho cả nhà.','Cơm niêu Đà Lạt'],
   ['12:30','rest','Về khách sạn, bé ngủ trưa',''],
-  ['15:30','','Quảng trường Lâm Viên + khu chơi tầng hầm','Nụ hoa atiso và bông dã quỳ khổng lồ bằng kính, sân rộng, không mất vé. Tầng hầm có khu vui chơi; trên sân có ô tô điện, patin cho trẻ.','Quảng trường Lâm Viên','Không thú'],
-  ['17:00','cafe','Cà phê: Doha Coffee','Ngay quảng trường Lâm Viên, ngồi nhìn bé chơi. Hỏi quán có nuôi chó mèo không trước khi ngồi.','Doha Coffee Đà Lạt'],
-  ['18:00','food','Tối: nem nướng Bà Hùng + chợ đêm','Nem nướng cuốn rau. Sau đó dạo chợ đêm: bánh tráng nướng, sữa đậu nành nóng, khoai nướng.','Nem nướng Bà Hùng','Mặc ấm']]},
- {id:'thu-4',d:'Thứ 4',date:'9/12',wx:'Mây nhiều',th:'Hồ Tuyền Lâm và cáp treo, chiều về chơi gần khách sạn.',s:[
-  ['7:30','food','Sáng: bánh căn','Bánh căn trứng nóng, nước chấm xíu mại.','Bánh căn'],
-  ['8:30','','Cáp treo Robin Hill → Thiền viện Trúc Lâm','Ngồi cabin ngắm rừng thông, xuống Thiền viện đi dạo vườn hoa, nhìn ra hồ Tuyền Lâm.','Cáp treo Đà Lạt Robin Hill'],
-  ['10:30','','Dạo hồ Tuyền Lâm','Bờ hồ rừng thông, có thể đi thuyền ngắn trên hồ.','Hồ Tuyền Lâm'],
-  ['11:45','food','Trưa: lẩu cá tầm','Lẩu cá tầm Dì 5 gần chợ Đà Lạt, hoặc nhà hàng cá tầm trên đường về.','Lẩu cá tầm Dì 5'],
+  ['15:30','','Quảng trường Lâm Viên','Mở 6:00–23:00, miễn phí. Nụ hoa atiso và bông dã quỳ khổng lồ bằng kính, sân rộng cho bé chạy.','Quảng trường Lâm Viên','Không thú'],
+  ['16:30','cafe','Cà phê: K\'fe House (trước là Doha)','Ngay trong khối Nụ Hoa, 2 Trần Quốc Toản. Hỏi quán có nuôi chó mèo không trước khi ngồi.','Kfe House 2 Trần Quốc Toản Đà Lạt'],
+  ['17:30','','Dạo chợ đêm Đà Lạt','Bánh tráng nướng, sữa đậu nành nóng, khoai nướng. Mặc ấm cho bé.','Chợ đêm Đà Lạt','Mặc ấm'],
+  ['19:00','food','Tối: nem nướng Dũng Lộc','B29 Khu quy hoạch Hoàng Văn Thụ, P.4, cùng hướng về khách sạn. ĐT 0916 233 196. Quán trong hẻm yên tĩnh.','Nem nướng Dũng Lộc Đà Lạt']]},
+ {id:'thu-4',d:'Thứ 4',date:'9/12',wx:'Mây nhiều',th:'Hồ Tuyền Lâm và cáp treo, chiều về chơi gần trung tâm.',s:[
+  ['7:30','food','Sáng: bánh căn Lệ','27/44 Yersin, bán sáng 7:00–11:00. Bánh căn trứng nóng, nước chấm xíu mại.','Bánh căn Lệ 27/44 Yersin'],
+  ['8:30','','Cáp treo Robin Hill → Thiền viện Trúc Lâm','Ga ở cuối đường Đống Đa. Thứ 2–6 chạy 7:30–11:30 và 13:00–17:00 (nghỉ trưa). Vé khứ hồi 150k người lớn, 120k trẻ dưới 1,2 m (từ 2 tuổi). Mua khứ hồi nếu để xe ở Robin.','Cáp treo Đà Lạt Đồi Robin'],
+  ['10:30','','Dạo hồ Tuyền Lâm','Bờ hồ rừng thông. Nhớ quay lại ga cáp trước 11:30 hoặc sau 13:00.','Hồ Tuyền Lâm'],
+  ['11:45','food','Trưa: lẩu cá tầm Dì 5','6 Đoàn Thị Điểm. Lẩu cá tầm nấu măng chua. Quán cũng có món thịt rừng; nên đặt bàn trước.','Quán Dì 5 lẩu cá tầm Đoàn Thị Điểm'],
   ['13:00','rest','Về khách sạn, bé ngủ trưa',''],
-  ['15:30','','Langfarm Center – Nông trại Cổ Tích','1B Hoàng Văn Thụ, đi bộ được từ khách sạn. Khu khủng long mô hình; trẻ dưới 6 tuổi có khu vui chơi trong nhà riêng.','Langfarm Center Nông trại cổ tích','Gần KS'],
-  ['17:00','cafe','Cà phê: Tròn Quán','Hẻm 79, số 8 Bùi Thị Xuân. Quán gỗ nhỏ, ấm, nhiều nắng. Hỏi quán có nuôi chó mèo không.','Tròn Quán cafe Bùi Thị Xuân'],
-  ['18:30','food','Tối: lẩu gà lá é','Tư Béo (321 Hai Bà Trưng) hoặc Tao Ngộ. Gà nướng cơm lam cho bé.','Lẩu gà lá é Tư Béo']]},
+  ['15:30','','Ga Đà Lạt (ga cổ)','Ngay cạnh số 1 Quang Trung. Chụp ảnh nhà ga, vườn hoa; nếu có chuyến chiều thì đi tàu cổ Trại Mát (vé 98k–191k/người). Hỏi giờ tàu tại quầy.','Ga Đà Lạt','Không thú'],
+  ['17:00','cafe','Cà phê: Tròn Quán','Cuối hẻm 79, số 8 Bùi Thị Xuân. Mở 7:00–22:00, ĐT 0357 367 031. Hỏi trước có thú nuôi không.','Tròn Quán 79/8 Bùi Thị Xuân'],
+  ['18:30','food','Tối: lẩu gà lá é Tao Ngộ','30 Bùi Thị Xuân (gần Tròn Quán), mở 8:00–22:30, ĐT 0398 607 510. Đông giờ 18–20h.','Lẩu gà lá é Tao Ngộ 30 Bùi Thị Xuân']]},
  {id:'thu-5',d:'Thứ 5',date:'10/12',wx:'Nắng nhẹ',th:'Ngày khu vui chơi cho bé: nhà banh, lều nhún, Lego. Không có thú.',s:[
-  ['7:30','food','Sáng: bánh mì xíu mại hoặc phở','Ăn nhẹ trước khi đi.','Bánh mì xíu mại'],
-  ['8:30','','Tea Resort Prenn – Kid\'s Club','Quốc lộ 20, chân đèo Prenn. Khu trẻ em có nhà banh, lều nhảy Jump, vườn Lego. Người lớn có trò mạnh nếu muốn.','Tea Resort Prenn Đà Lạt','Không thú'],
-  ['11:30','food','Trưa: gà nướng cơm lam','Gà nướng da giòn, cơm lam dẻo.','Gà nướng cơm lam'],
+  ['7:30','food','Sáng: bánh mì xíu mại hoặc phở','Ăn nhẹ trước khi đi.','Bánh mì xíu mại Đà Lạt'],
+  ['8:30','','Tea Resort Prenn – Kid\'s Club','QL20, chân đèo Prenn. Mở 7:30–17:00, giá vé khu du lịch tham khảo 220k–490k tùy gói. Khu trẻ em có nhà banh, lều nhảy, vườn Lego.','Tea Resort Prenn Đà Lạt','Không thú'],
+  ['11:30','food','Trưa: gà nướng ôm xôi Tư Béo','321 Hai Bà Trưng, mở 10:00–22:00. Gà nướng không cay, cơm lam dẻo, bé ăn được. Phục vụ đôi khi chậm.','Gà nướng ôm xôi Tư Béo 321 Hai Bà Trưng'],
   ['12:30','rest','Về khách sạn, bé ngủ trưa',''],
-  ['15:30','','MerPerle – Family Club','Khu vui chơi trong khách sạn MerPerle, nhận cả khách vãng lai: nhà banh, lều nhảy, Lego, khu game. Trong nhà, không lo trời lạnh.','MerPerle Dalat Hotel','Trong nhà'],
-  ['17:00','cafe','Cà phê: Windmills – Nhà 9 cánh','1 Lê Đại Hành, gần hồ Xuân Hương. Hỏi trước có thú nuôi không.','Windmills Coffee Lê Đại Hành'],
-  ['18:30','food','Tối: nướng BBQ Xích Lô quán','Gà nướng, thịt nướng, cơm lam, lẩu gà. Chọn bàn gần bếp than cho ấm.','Xích Lô quán Đà Lạt']]},
+  ['15:30','','MerPerle – Family Club','1 Hùng Vương, gần ga Đà Lạt. Mở 8:00–17:00, nhận khách vãng lai, vé từ 20k. Nhà banh, lều nhảy, Lego, khu game, trong nhà.','MerPerle Dalat Hotel 1 Hùng Vương','Trong nhà'],
+  ['17:00','cafe','Cà phê: Windmills','Quán gần hồ Xuân Hương, có bánh Pháp. Em chưa xác minh được giờ mở mới nhất, xem Maps trước khi đi. Hỏi trước có thú nuôi không.','Windmills Cafe Đà Lạt'],
+  ['18:30','food','Tối: Xàm buffet nướng','115 Phan Bội Châu, mở 16:00–22:00, khoảng 159k–199k/người. Chọn bàn gần cửa cho bé đỡ khói.','Xàm buffet 115 Phan Bội Châu']]},
  {id:'thu-6',d:'Thứ 6',date:'11/12',wx:'Trời quang',th:'Mua quà, trả phòng, về nhà.',s:[
-  ['7:30','food','Sáng: bánh căn hoặc bún bò','Ăn no trước khi về.','Bún bò Đà Lạt'],
+  ['7:30','food','Sáng: bún bò hoặc bánh căn','Ăn no trước khi về.','Bún bò Đà Lạt'],
   ['8:30','','Chợ Đà Lạt: mua quà','Mứt, atiso, dâu tây, bơ, hoa khô. Gói đồ dễ vỡ kỹ.','Chợ Đà Lạt'],
-  ['10:00','','Dự phòng: Phạm\'s Garden Coffee','Quán sân vườn rộng, có chỗ chơi cho trẻ. Hỏi trước có thú nuôi không.','Phạm\'s Garden Coffee Đà Lạt'],
+  ['10:00','','Dự phòng: Phạm\'s Garden Coffee','Quán sân vườn rộng, có chỗ chơi cho trẻ. Chưa xác minh địa chỉ mới nhất, xem Maps. Hỏi trước có thú nuôi không.','Phạm\'s Garden Coffee Đà Lạt'],
   ['11:00','rest','Về khách sạn dọn đồ, trả phòng 12:00',''],
   ['12:00','food','Trưa rồi lên đường','Ăn trưa gần khách sạn, cho bé ngủ trên đường về.','Pine View Hotel Dalat']]}
 ];
 const O=[
- ['Ga Đà Lạt + tàu cổ Trại Mát','Nhà ga cổ, chuyến tàu chạy chậm khoảng 7 km qua đồi, nhà kính, vườn hoa. Bé 3 tuổi thường rất thích đi tàu.',['Trong phố','Vé tàu 98–191k/lượt','Không thú'],'Thay Vườn hoa Thành phố (sáng thứ 3).','Ga Đà Lạt'],
+ ['Vườn ánh sáng Lumiere','Bảo tàng ánh sáng trong nhà ~2.000 m², 7 phòng chủ đề. Trip.com đang báo TẠM ĐÓNG CỬA, chưa có giờ mở lại; một số trang khác vẫn ghi mở 9:00–21:00. Gọi 038 906 9966 trước khi đi.',['222B Mai Anh Đào','Tạm đóng?','Trong nhà'],'Chỉ đi nếu gọi xác nhận còn mở.','Vườn ánh sáng Lumiere 222B Mai Anh Đào'],
  ['Đường hầm điêu khắc (đất sét)','Đường hầm và mô hình Đà Lạt xưa bằng đất sét, hồ Vô Cực. Mở 7:00–17:00. Đi buổi sáng 8:00–9:30 cho mát.',['~13–15 km','90k NL · 30k trẻ 1–1,2 m','Không thú'],'Ghép với sáng thứ 4 (cùng hướng hồ Tuyền Lâm).','Đường hầm điêu khắc Đà Lạt'],
  ['Đồi chè Cầu Đất','Đồi chè xanh, cầu gỗ săn mây, nhà máy trà cổ. Vào cửa miễn phí, chỉ trả tiền gửi xe. Tháng 12 vẫn là mùa săn mây.',['~20–25 km','Miễn phí','Đi sớm'],'Thay Tea Resort Prenn (sáng thứ 5) nếu cả nhà thích cảnh.','Đồi chè Cầu Đất'],
  ['Samten Hills','Đại bảo tháp, vườn rộng, cho trẻ tham gia thu hoạch nông sản. Có xe đưa đón 2 chiều từ trung tâm.',['Xa (Đơn Dương)','180–250k','Đi nửa ngày'],'Thay cả buổi sáng thứ 4 hoặc thứ 5.','Samten Hills Dalat'],
@@ -231,7 +232,7 @@ const O=[
  ['Tulu Tula Coffee','Quán nhiều góc chụp ảnh kiểu cổ tích, quốc lộ 20 hướng Cầu Đất.',['Cà phê','Hỏi trước có thú?'],'Ghé trên đường đi/về Cầu Đất.','Tulu Tula Coffee'],
  ['Cà phê Ký Ức','Trang trí kiểu châu Âu, tuyết trắng và rừng thông, có view mây.',['Cà phê','Hỏi trước có thú?'],'Thay Windmills (chiều thứ 5).','Cafe Ký Ức Đà Lạt']
 ];
-document.getElementById('opts').innerHTML=O.map(o=>`<article class="card"><h3>${esc(o[0])}</h3><div class="meta">${o[2].map(t=>`<span class="tag${/Hỏi|Xa/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div><p>${esc(o[1])}</p><a href="${M(o[4])}" target="_blank" rel="noopener">Bản đồ ↗</a><div class="swap">↔ ${esc(o[3])}</div></article>`).join('');
+document.getElementById('opts').innerHTML=O.map(o=>`<article class="card"><h3>${esc(o[0])}</h3><div class="meta">${o[2].map(t=>`<span class="tag${/Hỏi|Xa|Tạm/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div><p>${esc(o[1])}</p><a href="${M(o[4])}" target="_blank" rel="noopener">Bản đồ ↗</a><div class="swap">↔ ${esc(o[3])}</div></article>`).join('');
 const K='dalat-done';let done={};try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
 document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
 const nav=document.getElementById('nav');
