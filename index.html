@@ -99,7 +99,8 @@ ol.stops{list-style:none;margin:0;padding:0;border-left:2px solid var(--line);ma
 .stop.food::before{background:var(--sun);border-color:var(--sun)}
 .stop.cafe::before{background:#8a5a3b;border-color:#8a5a3b}
 .stop.rest::before{border-style:dashed;border-color:var(--mute)}
-.stop h3{font-family:"Be Vietnam Pro",sans-serif;font-size:17px;font-weight:600;display:flex;gap:10px;align-items:flex-start}
+.stop h3{font-family:"Be Vietnam Pro",sans-serif;font-size:17px;font-weight:600;display:flex;flex-wrap:wrap;gap:6px 10px;align-items:flex-start}
+.tag.park{background:light-dark(#e3eefc,#16263a);color:light-dark(#1d4f91,#9cc3f5)}
 .stop p{margin:4px 0 0;color:var(--mute);font-size:15px;max-width:62ch}
 .stop .links{margin-top:6px;display:flex;gap:12px;flex-wrap:wrap;font-size:14px}
 .tag{font-size:12px;font-weight:600;padding:2px 8px;border-radius:6px;background:light-dark(#e6f0ea,#1f3a2f);color:var(--pine);white-space:nowrap}
@@ -183,6 +184,10 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:20px 16px 36px
         <li>Đã bỏ hết điểm có thú: không Puppy Farm, không Wonderland (có cho thú ăn), không Langbiang Land (có vườn thú), không ZooDoo.</li>
         <li>Quán cà phê Đà Lạt hay nuôi chó mèo: hỏi trước khi ngồi, chọn bàn ngoài trời nếu có.</li>
         <li>Mang theo thuốc dị ứng người dùng quen; kiểm tra phòng khách sạn không nhận thú cưng (Pine View không nhận).</li></ul></div>
+      <div><h3>Đậu ô tô</h3><ul>
+        <li>Nhãn xanh dưới mỗi điểm là thông tin chỗ đỗ xe trên Google Maps; Maps không phân biệt ô tô hay xe máy, nên gần tới thì gọi hỏi nếu quán nhỏ.</li>
+        <li>Trên phố trung tâm Đà Lạt, ô tô đậu theo quy định ngày chẵn/lẻ: để ý biển báo.</li>
+        <li>Pine View có giữ xe miễn phí: đi gần (Langfarm, Florest, Hoàng Diệu) có thể để xe ở khách sạn.</li></ul></div>
       <div><h3>Mùa này có gì</h3><ul>
         <li>Hoa dã quỳ vàng nở dọc đường đèo và ven đồi.</li>
         <li>Festival Hoa Đà Lạt 2026 dự kiến khai mạc 12/12 (ngay sau chuyến đi), nhưng phố trung tâm đã trang trí hoa.</li>
@@ -198,37 +203,37 @@ const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&q
 const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Đà Lạt');
 const D=[
  {id:'thu-2',d:'Thứ 2',date:'7/12',wx:'Có thể mưa chiều',th:'Đến nơi, nhận phòng, chơi ngay cạnh khách sạn. 1 điểm chơi.',s:[
-  ['12:00','food','Trưa: Bánh mì xíu mại Phúc Hân','34 Hoàng Diệu, gần khách sạn. Ăn nhẹ rồi về nhận phòng.','Bánh Mì Xíu Mại Phúc Hân Hoàng Diệu','Mở 06:00–20:00'],
-  ['14:00','rest','Nhận phòng Pine View, bé ngủ trưa','23E Hoàng Văn Thụ. Nhận phòng từ 14:00.','Pine View Hotel Dalat','Nhận phòng 14:00'],
-  ['15:45','','Langfarm Center – Nông trại Cổ Tích','1B Hoàng Văn Thụ, đi bộ từ khách sạn. Có khu chơi trong nhà cho trẻ dưới 6 tuổi, hợp chiều mưa.','Langfarm Center 1B Hoàng Văn Thụ','Mở 07:30–17:30'],
-  ['18:30','food','Tối: Quán lẩu bò Dìn','Hẻm 8/1 Hoàng Diệu, gần khách sạn. Đông khách, nên đến sớm.','Quán lẩu bò Dìn 8/1 Hoàng Diệu','Mở 09:00–22:00']]},
+  ['12:00','food','Trưa: Bánh mì xíu mại Phúc Hân','34 Hoàng Diệu, gần khách sạn. Ăn nhẹ rồi về nhận phòng.','Bánh Mì Xíu Mại Phúc Hân Hoàng Diệu','Mở 06:00–20:00','Có bãi đỗ miễn phí'],
+  ['14:00','rest','Nhận phòng Pine View, bé ngủ trưa','23E Hoàng Văn Thụ. Nhận phòng từ 14:00.','Pine View Hotel Dalat','Nhận phòng 14:00','KS giữ xe miễn phí'],
+  ['15:45','','Langfarm Center – Nông trại Cổ Tích','1B Hoàng Văn Thụ, đi bộ từ khách sạn. Có khu chơi trong nhà cho trẻ dưới 6 tuổi, hợp chiều mưa.','Langfarm Center 1B Hoàng Văn Thụ','Mở 07:30–17:30','Đỗ trong khuôn viên'],
+  ['18:30','food','Tối: Quán lẩu bò Dìn','Hẻm 8/1 Hoàng Diệu, gần khách sạn. Đông khách, nên đến sớm.','Quán lẩu bò Dìn 8/1 Hoàng Diệu','Mở 09:00–22:00','Bãi đỗ miễn phí · quán trong hẻm']]},
  {id:'thu-3',d:'Thứ 3',date:'8/12',wx:'Ít mưa',th:'Trung tâm: hoa và hồ buổi sáng, quảng trường buổi chiều. 2 điểm chơi.',s:[
-  ['7:30','food','Sáng: Bánh cuốn Ông Sĩ','34 Hùng Vương. Bánh cuốn mềm, bé dễ ăn.','Bánh Cuốn Ông Sĩ 34 Hùng Vương','Mở 06:30–11:00'],
-  ['8:30','','Vườn hoa Đà Lạt + đạp vịt hồ Xuân Hương','02 Trần Nhân Tông. Vườn hoa nằm sát hồ: dạo vườn hoa rồi đạp thuyền thiên nga ngay bờ hồ. Mặc áo phao cho bé.','Vườn hoa Đà Lạt 02 Trần Nhân Tông','Mở 06:30–18:00'],
-  ['11:30','food','Trưa: Quán 2ơi! – Cơm Trưa','14bis Mai Hoa Thôn. Cơm nhà, chỉ bán buổi trưa.','Quán 2ơi Cơm Trưa Đà Lạt','Mở 10:00–15:00'],
+  ['7:30','food','Sáng: Bánh cuốn Ông Sĩ','34 Hùng Vương. Bánh cuốn mềm, bé dễ ăn.','Bánh Cuốn Ông Sĩ 34 Hùng Vương','Mở 06:30–11:00','Có bãi đỗ miễn phí'],
+  ['8:30','','Vườn hoa Đà Lạt + đạp vịt hồ Xuân Hương','02 Trần Nhân Tông. Vườn hoa nằm sát hồ: dạo vườn hoa rồi đạp thuyền thiên nga ngay bờ hồ. Mặc áo phao cho bé.','Vườn hoa Đà Lạt 02 Trần Nhân Tông','Mở 06:30–18:00','Maps không ghi bãi đỗ'],
+  ['11:30','food','Trưa: Quán 2ơi! – Cơm Trưa','14bis Mai Hoa Thôn. Cơm nhà, chỉ bán buổi trưa.','Quán 2ơi Cơm Trưa Đà Lạt','Mở 10:00–15:00','Có bãi + gara miễn phí'],
   ['12:30','rest','Về khách sạn, bé ngủ trưa',''],
-  ['15:30','','Quảng trường Lâm Viên','Sân rộng cho bé chạy, nụ hoa atiso bằng kính. Miễn phí.','Quảng trường Lâm Viên','Mở cả ngày'],
-  ['17:30','food','Tối: Nem nướng Phượng (chi nhánh 2)','13 Nguyễn Văn Cừ, gần chợ đêm.','Nem nướng Phượng Chi nhánh 2 13 Nguyễn Văn Cừ','Mở 10:30–21:00'],
-  ['18:30','','Tùy sức bé: dạo chợ đêm 30 phút','Nếu bé mệt thì về thẳng khách sạn. Mặc ấm.','Chợ Đêm Đà Lạt','Mở 17:30–24:00']]},
+  ['15:30','','Quảng trường Lâm Viên','Sân rộng cho bé chạy, nụ hoa atiso bằng kính. Miễn phí.','Quảng trường Lâm Viên','Mở cả ngày','Bãi đỗ miễn phí & có phí'],
+  ['17:30','food','Tối: Nem nướng Phượng (chi nhánh 2)','13 Nguyễn Văn Cừ, gần chợ đêm.','Nem nướng Phượng Chi nhánh 2 13 Nguyễn Văn Cừ','Mở 10:30–21:00','Có bãi đỗ miễn phí'],
+  ['18:30','','Tùy sức bé: dạo chợ đêm 30 phút','Nếu bé mệt thì về thẳng khách sạn. Mặc ấm.','Chợ Đêm Đà Lạt','Mở 17:30–24:00','Gửi ở bãi/gara chợ Đà Lạt']]},
  {id:'thu-4',d:'Thứ 4',date:'9/12',wx:'Mây nhiều',th:'Sáng đi cáp treo, chiều nghỉ ngơi ngồi cà phê. 1 điểm chơi.',s:[
-  ['7:30','food','Sáng: Bánh Căn Nhà Gạo','48 Hoàng Diệu, gần khách sạn.','Bánh Căn Nhà Gạo 48 Hoàng Diệu','Mở 06:30–12:30'],
-  ['8:30','','Cáp treo Robin Hill → Thiền viện Trúc Lâm','Đi cáp, dạo Thiền viện và ngắm hồ Tuyền Lâm từ trên, rồi đi cáp về. Cáp nghỉ trưa 11:45–13:00 nên về trước 11:30. Vé khứ hồi 150k người lớn, 120k trẻ dưới 1,2 m.','Cáp treo Đà Lạt Đồi Robin','Cáp 07:30–11:45 · 13:00–16:45'],
-  ['11:45','food','Trưa: Tiệm cơm 1 9 HỒI ĐÓ','06 Phù Đổng Thiên Vương. Cơm nhà kiểu xưa.','Tiệm cơm 1 9 HỒI ĐÓ','Mở 10:00–15:30'],
+  ['7:30','food','Sáng: Bánh Căn Nhà Gạo','48 Hoàng Diệu, gần khách sạn.','Bánh Căn Nhà Gạo 48 Hoàng Diệu','Mở 06:30–12:30','Có bãi đỗ miễn phí'],
+  ['8:30','','Cáp treo Robin Hill → Thiền viện Trúc Lâm','Đi cáp, dạo Thiền viện và ngắm hồ Tuyền Lâm từ trên, rồi đi cáp về. Cáp nghỉ trưa 11:45–13:00 nên về trước 11:30. Vé khứ hồi 150k người lớn, 120k trẻ dưới 1,2 m.','Cáp treo Đà Lạt Đồi Robin','Cáp 07:30–11:45 · 13:00–16:45','Maps không ghi bãi đỗ'],
+  ['11:45','food','Trưa: Tiệm cơm 1 9 HỒI ĐÓ','06 Phù Đổng Thiên Vương. Cơm nhà kiểu xưa.','Tiệm cơm 1 9 HỒI ĐÓ','Mở 10:00–15:30','Có bãi đỗ miễn phí'],
   ['13:00','rest','Về khách sạn, bé ngủ trưa',''],
-  ['16:00','cafe','Cà phê: Tiệm Cà Phê Trứng Cô Ba','105 Hai Bà Trưng. Ngồi nghỉ, không đi thêm điểm nào. Hỏi trước có thú nuôi không.','Tiệm Cà Phê Trứng Cô Ba 105 Hai Bà Trưng','Mở 06:30–23:30'],
-  ['18:30','food','Tối: Lẩu gà lá é Tao Ngộ 2','27 Lê Đại Hành. Đông giờ 18–20h.','Lẩu Gà Lá É Tao Ngộ 2 27 Lê Đại Hành','Mở 08:00–22:30']]},
+  ['16:00','cafe','Cà phê: Tiệm Cà Phê Trứng Cô Ba','105 Hai Bà Trưng. Ngồi nghỉ, không đi thêm điểm nào. Hỏi trước có thú nuôi không.','Tiệm Cà Phê Trứng Cô Ba 105 Hai Bà Trưng','Mở 06:30–23:30','Có bãi đỗ miễn phí'],
+  ['18:30','food','Tối: Lẩu gà lá é Tao Ngộ 2','27 Lê Đại Hành. Đông giờ 18–20h.','Lẩu Gà Lá É Tao Ngộ 2 27 Lê Đại Hành','Mở 08:00–22:30','Có bãi đỗ miễn phí']]},
  {id:'thu-5',d:'Thứ 5',date:'10/12',wx:'Nắng nhẹ',th:'Sáng vườn hoa trong rừng thông, chiều bé chơi khu trong nhà. 2 điểm chơi.',s:[
-  ['7:30','food','Sáng: Bún bò thố đá Sông Hương','Cầu Mạc Đĩnh Chi. Chỉ bán buổi sáng.','Bún bò thố đá Đà lạt Sông Hương','Mở 06:00–11:00'],
-  ['8:30','','The Florest – Hoa Trong Rừng','Thôn 4, Cam Ly, cùng phía khách sạn. Đường đi bộ dài, mang địu cho bé, đi 1,5–2 tiếng là đủ.','The Florest Hoa Trong Rừng','Mở 05:30–18:30'],
-  ['11:45','food','Trưa: Bò Tơ Dã Chiến – Hùng Bò','116 Hùng Vương, 100–200k/người.','Bò Tơ Dã Chiến Hùng Bò 116 Hùng Vương','Mở 08:30–22:00'],
+  ['7:30','food','Sáng: Bún bò thố đá Sông Hương','Cầu Mạc Đĩnh Chi. Chỉ bán buổi sáng.','Bún bò thố đá Đà lạt Sông Hương','Mở 06:00–11:00','Có bãi + gara miễn phí'],
+  ['8:30','','The Florest – Hoa Trong Rừng','Thôn 4, Cam Ly, cùng phía khách sạn. Đường đi bộ dài, mang địu cho bé, đi 1,5–2 tiếng là đủ.','The Florest Hoa Trong Rừng','Mở 05:30–18:30','Đỗ trong khuôn viên'],
+  ['11:45','food','Trưa: Bò Tơ Dã Chiến – Hùng Bò','116 Hùng Vương, 100–200k/người.','Bò Tơ Dã Chiến Hùng Bò 116 Hùng Vương','Mở 08:30–22:00','Có bãi đỗ miễn phí'],
   ['12:45','rest','Về khách sạn, bé ngủ trưa',''],
-  ['15:30','','MerPerle – Family Club','1 Hùng Vương. Nhà banh, lều nhảy, Lego, trong nhà. Vé từ 20k.','MerPerle Dalat Hotel 1 Hùng Vương','Mở 08:00–17:00'],
-  ['17:45','food','Tối sớm: Cơm gà xối mỡ Như Ý 3','56/2 Hải Thượng, gần khách sạn. Quán đóng 19:00, gọi món trước 18:30.','Cơm gà xối mỡ Như Ý 3 56/2 Hải Thượng','Mở 08:00–19:00']]},
+  ['15:30','','MerPerle – Family Club','1 Hùng Vương. Nhà banh, lều nhảy, Lego, trong nhà. Vé từ 20k.','MerPerle Dalat Hotel 1 Hùng Vương','Mở 08:00–17:00','KS có đỗ xe miễn phí'],
+  ['17:45','food','Tối sớm: Cơm gà xối mỡ Như Ý 3','56/2 Hải Thượng, gần khách sạn. Quán đóng 19:00, gọi món trước 18:30.','Cơm gà xối mỡ Như Ý 3 56/2 Hải Thượng','Mở 08:00–19:00','Có bãi đỗ miễn phí']]},
  {id:'thu-6',d:'Thứ 6',date:'11/12',wx:'Trời quang',th:'Mua quà, trả phòng, về nhà.',s:[
-  ['7:30','food','Sáng: Phở Phi Thuyền','78 Phan Đình Phùng (mặt sau).','Phở Phi Thuyền 78 Phan Đình Phùng','Mở 06:00–11:00'],
-  ['8:30','','Chợ Đà Lạt: mua quà','Mứt, atiso, dâu tây, bơ, hoa khô.','Chợ Đà Lạt'],
-  ['10:30','rest','Về khách sạn dọn đồ, trả phòng trước 12:00','','Pine View Hotel Dalat','Trả phòng 12:00'],
-  ['11:45','food','Trưa: Cơm niêu Như Ngọc rồi lên đường','1/18 Hồ Tùng Mậu. Cho bé ngủ trên xe.','Nhà hàng Như Ngọc Cơm niêu 1/18 Hồ Tùng Mậu','Mở 10:30–21:00']]}
+  ['7:30','food','Sáng: Bánh mì xíu mại Phúc Hân','34 Hoàng Diệu, gần khách sạn. (Phở Phi Thuyền đã bỏ: Maps không ghi chỗ đỗ, đường Phan Đình Phùng đông.)','Bánh Mì Xíu Mại Phúc Hân Hoàng Diệu','Mở 06:00–20:00','Có bãi đỗ miễn phí'],
+  ['8:30','','Chợ Đà Lạt: mua quà','Mứt, atiso, dâu tây, bơ, hoa khô.','Chợ Đà Lạt','','Có bãi + gara (có phí/miễn phí)'],
+  ['10:30','rest','Về khách sạn dọn đồ, trả phòng trước 12:00','','Pine View Hotel Dalat','Trả phòng 12:00','KS giữ xe miễn phí'],
+  ['11:45','food','Trưa: Cơm niêu Như Ngọc rồi lên đường','1/18 Hồ Tùng Mậu. Cho bé ngủ trên xe.','Nhà hàng Như Ngọc Cơm niêu 1/18 Hồ Tùng Mậu','Mở 10:30–21:00','Có bãi đỗ miễn phí']]}
 ];
 const LS=[
  ['Tham quan',[['Langfarm Center','4,8','07:30–17:30'],['The Florest Hoa Trong Rừng','4,4','05:30–18:30'],['Đồi Chè Cầu Đất','4,4','06:00–18:00'],['Nhà thờ Chánh Tòa (Con Gà)','4,6','Lễ 05:15 & 17:15'],['Trường Cao đẳng Đà Lạt','4,5',''],['Chợ Đêm Đà Lạt','4,2','17:30–24:00'],['Chùa Linh Ẩn','4,7','05:00–17:00 · Xa (Nam Ban)'],['Mongo Land','4,5','Hỏi trước có thú?'],['Avocado Farm','4,9','Trang trại – hỏi thú'],['Floating Town',''],['Langbiang Land','','Có vườn thú – tránh']]],
@@ -253,7 +258,7 @@ const O=[
 document.getElementById('opts').innerHTML=O.map(o=>`<article class="card"><h3>${esc(o[0])}</h3><div class="meta">${o[2].map(t=>`<span class="tag${/Hỏi|Xa|Tạm/.test(t)?' warn':''}">${esc(t)}</span>`).join('')}</div><p>${esc(o[1])}</p><a href="${M(o[4])}" target="_blank" rel="noopener">Bản đồ ↗</a><div class="swap">↔ ${esc(o[3])}</div></article>`).join('');
 document.getElementById('mylist').innerHTML=LS.map(g=>`<div class="grp"><h3>${esc(g[0])}</h3><ul>${g[1].map(x=>`<li><a href="${M(x[0])}" target="_blank" rel="noopener">${esc(x[0])}</a><span class="r">${x[1]?'★ '+x[1]:''}${x[2]?` <span class="tag${/Hỏi|Xa|xa|tránh|Đóng|không còn/.test(x[2])?' warn':''}">${esc(x[2])}</span>`:''}</span></li>`).join('')}</ul></div>`).join('');
 const K='dalat-done-v2';let done={};try{done=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
-document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
+document.getElementById('days').innerHTML=D.map(d=>`<section class="band day" id="${d.id}"><div class="dh"><h2>${d.d}</h2><span class="date">${d.date}</span><span class="wx">${d.wx}</span></div><p class="theme">${esc(d.th)}</p><ol class="stops">${d.s.map((s,i)=>{const k=d.id+'-'+i;return `<li class="stop ${s[1]}${done[k]?' done':''}"><span class="t">${s[0]}</span><h3><input type="checkbox" class="ck" id="${k}" ${done[k]?'checked':''} aria-label="Đã đi"><span class="n">${esc(s[2])}</span>${s[5]?`<span class="tag">${s[5]}</span>`:''}${s[6]?`<span class="tag ${/không ghi|hẻm/.test(s[6])?'warn':'park'}">${s[6]}</span>`:''}</h3>${s[3]?`<p>${esc(s[3])}</p>`:''}${s[4]?`<div class="links"><a href="${M(s[4])}" target="_blank" rel="noopener">Bản đồ ↗</a></div>`:''}</li>`}).join('')}</ol></section>`).join('');
 const nav=document.getElementById('nav');
 const prog=()=>{const tot=document.querySelectorAll('.ck').length,n=document.querySelectorAll('.ck:checked').length;document.getElementById('pg').textContent=n+'/'+tot+' điểm'};
 nav.innerHTML=D.map(d=>`<a href="#${d.id}">${d.d} · ${d.date}</a>`).join('')+'<a href="#tuy-chon">Tùy chọn</a><a href="#ds-cua-anh">DS của anh</a>'+'<span class="prog" id="pg"></span>';
