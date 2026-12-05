@@ -33,6 +33,7 @@ html{scroll-padding-top:64px}
 <symbol id="i-flower" viewBox="0 0 24 24"><circle cx="12" cy="5.5" r="2.5"/><circle cx="15.8" cy="9.2" r="2.5"/><circle cx="8.2" cy="9.2" r="2.5"/><circle cx="12" cy="9" r="1"/><path d="M12 12v9M12 17c-1.5-1.5-3.5-1.5-4.5-.5M12 18.5c1.5-1.5 3.5-1.5 4.5-.5"/></symbol>
 <symbol id="i-pine" viewBox="0 0 24 24"><path d="M12 2 6.5 10h3l-4 6h4l-3 4h11l-3-4h4l-4-6h3Z"/><path d="M12 20v2"/></symbol>
 <symbol id="i-cable" viewBox="0 0 24 24"><path d="M2 4l20 3"/><path d="M12 5.5V9"/><rect x="6" y="9" width="12" height="10" rx="2"/><path d="M6 13.5h12M10 9v4.5M14 9v4.5"/></symbol>
+<symbol id="i-train" viewBox="0 0 24 24"><rect x="5" y="3" width="14" height="14" rx="3"/><path d="M5 10h14M8 17l-2 4M16 17l2 4"/><circle cx="9" cy="13.5" r=".9"/><circle cx="15" cy="13.5" r=".9"/></symbol>
 <symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1 13H6Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></symbol>
 <symbol id="i-balloon" viewBox="0 0 24 24"><path d="M12 3a6 6 0 0 1 6 6c0 4-3 7-6 7s-6-3-6-7a6 6 0 0 1 6-6Z"/><path d="M11 18h2l-1-2Z"/><path d="M12 18c0 2-2 2-2 4"/></symbol>
 <symbol id="i-castle" viewBox="0 0 24 24"><path d="M4 21V9l2-2 2 2v3h8V9l2-2 2 2v12Z"/><path d="M10 21v-4a2 2 0 0 1 4 0v4"/><path d="M12 12V4l3 1.5L12 7"/></symbol>
@@ -232,7 +233,7 @@ footer{font-size:13px;color:var(--mute);text-align:center;padding:20px 16px 36px
 <script>
 {
 const IC=(n,c)=>`<svg ${c?`class="${c}"`:''} aria-hidden="true"><use href="#i-${n}"/></svg>`;
-const pick=s=>{const t=s[2];if(s[1]==='rest')return /phòng|dọn đồ/.test(t)?'home':'moon';if(s[1]==='food')return 'bowl';if(s[1]==='cafe')return 'cup';if(/Cáp treo/.test(t))return 'cable';if(/[Cc]hợ/.test(t))return 'bag';if(/Langfarm/.test(t))return 'castle';if(/MerPerle|Kid|nhà banh/.test(t))return 'balloon';if(/Quảng trường/.test(t))return 'bud';if(/hoa|Hoa|Florest/.test(t))return 'flower';return 'pine'};
+const pick=s=>{const t=s[2];if(s[1]==='rest')return /phòng|dọn đồ/.test(t)?'home':'moon';if(s[1]==='food')return 'bowl';if(s[1]==='cafe')return 'cup';if(/Cáp treo/.test(t))return 'cable';if(/tàu|Ga Đà Lạt/.test(t))return 'train';if(/[Cc]hợ/.test(t))return 'bag';if(/Langfarm/.test(t))return 'castle';if(/MerPerle|Kid|nhà banh/.test(t))return 'balloon';if(/Quảng trường/.test(t))return 'bud';if(/hoa|Hoa|Florest/.test(t))return 'flower';return 'pine'};
 const wxi=w=>/Có thể mưa/.test(w)?'rain':/Mây/.test(w)?'cloud':/Ít mưa/.test(w)?'suncloud':'sun';
 const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const M=q=>'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(q+' Đà Lạt');
@@ -257,10 +258,10 @@ const D=[
   ['13:00','rest','Về khách sạn, bé ngủ trưa',''],
   ['16:00','cafe','Cà phê: Đậm Đà Lạt Coffee Roasters','138 Yersin. Trong danh sách của anh, 4,8★. Yersin không nằm trong danh sách phố cấm đỗ. Ngồi nghỉ, không đi thêm điểm nào.','Đậm Đà Lạt Coffee Roasters 138 Yersin','Mở 07:00–22:00','Có bãi đỗ miễn phí'],
   ['18:30','food','Tối: Lẩu gà lá é Tao Ngộ 2','27 Lê Đại Hành. Đông giờ 18–20h.','Lẩu Gà Lá É Tao Ngộ 2 27 Lê Đại Hành','Mở 08:00–22:30','Có bãi đỗ miễn phí']]},
- {id:'thu-5',d:'Thứ 5',date:'10/12',wx:'Nắng nhẹ',th:'Sáng vườn hoa trong rừng thông, chiều ghé tường hoa đang hot. 2 điểm chơi.',s:[
+ {id:'thu-5',d:'Thứ 5',date:'10/12',wx:'Nắng nhẹ',th:'Sáng đi tàu cổ, chiều ghé tường hoa đang hot. 2 điểm chơi.',s:[
   ['7:30','food','Sáng: Bún bò thố đá Sông Hương','Cầu Mạc Đĩnh Chi. Chỉ bán buổi sáng.','Bún bò thố đá Đà lạt Sông Hương','Mở 06:00–11:00','Có bãi + gara miễn phí'],
-  ['8:30','','The Florest – Hoa Trong Rừng','Thôn 4, Cam Ly, cùng phía khách sạn. Đường đi bộ dài, mang địu cho bé, đi 1,5–2 tiếng là đủ.','The Florest Hoa Trong Rừng','Mở 05:30–18:30','Đỗ trong khuôn viên'],
-  ['11:45','food','Trưa: Bò Tơ Dã Chiến – Hùng Bò','116 Hùng Vương, 100–200k/người.','Bò Tơ Dã Chiến Hùng Bò 116 Hùng Vương','Mở 08:30–22:00','Có bãi đỗ miễn phí'],
+  ['9:15','','Ga Đà Lạt + tàu cổ đi Trại Mát','Ga cổ ở Quang Trung (gần đường Hùng Vương). Tàu DL3 khởi hành 09:55, tới Trại Mát 10:25, nghỉ khoảng 30 phút, đi tàu DL4 về lúc 10:55, về tới ga 11:25. Đây là cặp chuyến chạy cố định hằng ngày. Tới trước 9:30 để mua vé; bé được ngồi tàu, ngắm nhà kính và vườn rau.','Ga Đà Lạt Quang Trung','Tàu 09:55 · về 11:25','Bãi đỗ có phí tại ga'],
+  ['11:45','food','Trưa: Bò Tơ Dã Chiến – Hùng Bò','116 Hùng Vương, gần ga, 100–200k/người.','Bò Tơ Dã Chiến Hùng Bò 116 Hùng Vương','Mở 08:30–22:00','Có bãi đỗ miễn phí'],
   ['12:45','rest','Về khách sạn, bé ngủ trưa',''],
   ['15:30','','Tường hoa hẻm 63 Đống Đa + hoa Festival quanh trung tâm','Bức tường hoa mắt huyền đang hot (Nhân La Cà vừa quay). Đi sớm vì cuối tuần phải xếp hàng 30 phút. Sau đó lái một vòng ngắm hoa Festival quanh đài phun nước, Lê Đại Hành, Hồ Tùng Mậu. Đi ngắn khoảng 1 tiếng.','Hẻm 63 Đống Đa Đà Lạt','Ngoài trời, miễn phí','Đỗ trên Đống Đa – xem biển'],
   ['17:45','food','Tối sớm: Cơm gà xối mỡ Như Ý 3','56/2 Hải Thượng, gần khách sạn. Quán đóng 19:00, gọi món trước 18:30.','Cơm gà xối mỡ Như Ý 3 56/2 Hải Thượng','Mở 08:00–19:00','Có bãi đỗ miễn phí']]},
@@ -279,6 +280,7 @@ const LS=[
 ];
 const O=[
  ['Đồi cỏ hồng gần hồ Tuyền Lâm','Mùa cỏ hồng cuối năm, cách đường hầm điêu khắc khoảng 500 m. Đẹp nhất sáng sớm; đồi dốc, mang địu cho bé.',['Ngoài trời','Miễn phí','Theo mùa'],'Ghép với sáng thứ 4 (cùng hướng Tuyền Lâm).','Đồi cỏ hồng hồ Tuyền Lâm'],
+ ['The Florest – Hoa Trong Rừng','Vườn hoa lớn giữa rừng thông, mở 05:30–18:30, có bãi đỗ trong khuôn viên. Đã bỏ khỏi lịch theo ý anh.',['Thôn 4, Cam Ly','Đi bộ nhiều'],'Dự phòng nếu muốn ngắm hoa.','The Florest Hoa Trong Rừng'],
  ['MerPerle – Family Club','Khu chơi trong nhà: nhà banh, lều nhảy, Lego; vé từ 20k, mở 8:00–17:00. Đã bỏ khỏi lịch theo ý anh.',['Trong nhà','1 Hùng Vương'],'Dự phòng nếu chiều mưa.','MerPerle Dalat Hotel 1 Hùng Vương'],
  ['Vườn ánh sáng Lumiere','Bảo tàng ánh sáng trong nhà ~2.000 m², 7 phòng chủ đề. Trip.com đang báo TẠM ĐÓNG CỬA, chưa có giờ mở lại; một số trang khác vẫn ghi mở 9:00–21:00. Gọi 038 906 9966 trước khi đi.',['222B Mai Anh Đào','Tạm đóng?','Trong nhà'],'Chỉ đi nếu gọi xác nhận còn mở.','Vườn ánh sáng Lumiere 222B Mai Anh Đào'],
  ['Đường hầm điêu khắc (đất sét)','Đường hầm và mô hình Đà Lạt xưa bằng đất sét, hồ Vô Cực. Mở 7:00–17:00. Đi buổi sáng 8:00–9:30 cho mát.',['~13–15 km','90k NL · 30k trẻ 1–1,2 m','Không thú'],'Ghép với sáng thứ 4 (cùng hướng hồ Tuyền Lâm).','Đường hầm điêu khắc Đà Lạt'],
